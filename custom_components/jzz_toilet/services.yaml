@@ -1,0 +1,10 @@
+set_dp:
+  fields:
+    name:
+      required: true
+      selector:
+        text:
+    value:
+      required: true
+      selector:
+        text:

@@ -1,0 +1,13 @@
+{
+  "domain": "jzz_toilet",
+  "name": "京东京造智能马桶",
+  "codeowners": [
+    "@BuvkB"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/BuvkB/jzz-toilet-integration",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "requirements": [],
+  "version": "1.1.0"
+}

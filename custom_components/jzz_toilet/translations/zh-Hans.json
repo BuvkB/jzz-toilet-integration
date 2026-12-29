@@ -1,0 +1,55 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "连接马桶蓝牙网关",
+        "description": "填写运行 Toilet Bridge 的机顶盒 IP 与端口（默认 8765）。",
+        "data": {
+          "host": "网关 IP 地址",
+          "port": "网关 HTTP 端口",
+          "scan_interval": "状态刷新间隔（秒）"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "无法连接到网关，请确认机顶盒在线且 Toilet Bridge 正在运行。",
+      "invalid_response": "网关响应格式不正确。"
+    },
+    "abort": {
+      "already_configured": "该网关已配置。"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "网关连接与刷新设置",
+        "description": "修改马桶蓝牙网关（Toilet Bridge APK）的 IP、HTTP 端口或刷新间隔。保存时会自动测试连接，通过后立即生效。",
+        "data": {
+          "host": "网关 IP 地址",
+          "port": "网关 HTTP 端口",
+          "scan_interval": "状态刷新间隔（秒）"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "无法连接到网关，请确认机顶盒在线、Toilet Bridge 网关正在运行且 IP/端口填写正确。",
+      "invalid_response": "该地址未返回马桶网关格式的数据，请确认端口指向 Toilet Bridge 服务。"
+    }
+  },
+  "services": {
+    "set_dp": {
+      "name": "下发原始 DP 指令",
+      "description": "直接向马桶发送任意 DP 控制指令。",
+      "fields": {
+        "name": {
+          "name": "DP 名称或 code",
+          "description": "例如 光感夜灯 或 light"
+        },
+        "value": {
+          "name": "数值",
+          "description": "开关传 1/0，档位传档位字符串或索引"
+        }
+      }
+    }
+  }
+}
